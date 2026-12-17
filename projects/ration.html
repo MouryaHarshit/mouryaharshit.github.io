@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ration centre hygiene system | Harshit Mourya</title>
+<meta name="description" content="A COVID-period prototype that opens a shared fingerprint reader only after hands are sanitized.">
+<meta property="og:title" content="Ration centre hygiene system | Harshit Mourya">
+<meta property="og:description" content="A COVID-period prototype that opens a shared fingerprint reader only after hands are sanitized.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="wrap top"><a class="name" href="../index.html">Harshit Mourya</a>
+<nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#publications">Publications</a><a href="#contact">Contact</a></nav></header>
+<main>
+
+<div class="wrap intro"><h1>Hygiene and authentication system for ration distribution centres in rural India</h1>
+<p>A station that opens a shared fingerprint reader only after a person’s hands have been sanitized.</p>
+<dl class="facts"><div><dt>Work</dt><dd>Course project, Department of Design, IIT Delhi</dd></div><div><dt>Year</dt><dd>2021</dd></div><div><dt>Status</dt><dd>Proof of concept</dd></div></dl></div>
+<section><div class="wrap"><h2>The problem</h2>
+<p>At ration centres, people share a fingerprint reader, a signing register, cash and ration cards. During COVID each was a possible point of transmission. Using sanitizer was voluntary, and everyone touched the same bottle.</p></div></section>
+<section><div class="wrap"><h2>How it works</h2>
+<ol class="steps"><li>An infrared sensor detects a hand under the sprayer.</li><li>A servo motor presses the sprayer, so nobody touches the bottle.</li><li>A second servo opens the gate to the fingerprint reader.</li><li>An ultrasonic sensor keeps the gate open while the person is within about 1 m, then closes it.</li></ol>
+<p>The order is fixed by the machine, so it does not depend on people remembering to follow it.</p></div></section>
+<section><div class="wrap"><h2>What was built</h2>
+<div class="two"><figure><img src="../assets/img/ration-sketch.webp" width="1300" height="779" alt="Hand sketches of the station, sprayer, gate and wiring"><figcaption>Sketches of the station, the sprayer, the gate and the wiring.</figcaption></figure>
+<figure><img src="../assets/img/ration-prototype.webp" width="800" height="430" alt="Cardboard prototype with two openings"><figcaption>The cardboard and Arduino prototype, built at home during lockdown.</figcaption></figure></div>
+<p>The idea also included a UV chamber with a moving floor to clean cash and cards. It stayed a concept, because the parts could not be obtained during COVID.</p>
+<p><a href="https://www.youtube.com/watch?v=15u-xHWo5KM">Watch the prototype on YouTube</a></p>
+<div class="next"><a href="laryngoscope.html">Next project: video laryngoscope</a><a href="../index.html#projects">All projects</a></div></div></section>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p><a href="mailto:harshit.mourya@design.iitd.ac.in">harshit.mourya@design.iitd.ac.in</a></p>
+<p><a href="https://www.linkedin.com/in/harshit-mourya-iitd">LinkedIn</a></p>
+<p>Department of Design, Indian Institute of Technology Delhi</p>
+</div></footer>
+</body>
+</html>
