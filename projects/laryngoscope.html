@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video laryngoscope | Harshit Mourya</title>
+<meta name="description" content="A video laryngoscope designed around Indian airway anatomy, with built-in force sensing.">
+<meta property="og:title" content="Video laryngoscope | Harshit Mourya">
+<meta property="og:description" content="A video laryngoscope designed around Indian airway anatomy, with built-in force sensing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="wrap top"><a class="name" href="../index.html">Harshit Mourya</a>
+<nav aria-label="Main"><a href="../index.html#projects">Projects</a><a href="../index.html#publications">Publications</a><a href="#contact">Contact</a></nav></header>
+<main>
+
+<div class="wrap intro"><h1>Video laryngoscope for Indian airway anatomy</h1>
+<p>A laryngoscope holds the airway open so that a breathing tube can be placed. This one is shaped from CT scans of Indian patients and shows the force being applied.</p>
+<dl class="facts"><div><dt>Work</dt><dd>PhD project, IIT Delhi with AIIMS Delhi</dd></div><div><dt>Since</dt><dd>2021</dd></div><div><dt>Patent</dt><dd>Application under examination</dd></div></dl></div>
+<section><div class="wrap"><h2>What clinicians told me</h2>
+<p>I observed more than 30 intubations at AIIMS Delhi and interviewed 15 anaesthetists. Their problems set the direction of the design.</p>
+<div class="scroll"><table><thead><tr><th scope="col">Problem raised</th><th scope="col">What I did about it</th></tr></thead><tbody>
+<tr><td>Blade sizes felt unsuitable for their patients, and choosing a size was hard</td><td>Studied airway shape in CT scans of 118 patients to derive blade shapes</td></tr>
+<tr><td>No way to know the force on the tissue</td><td>Built a force sensor into the blade</td></tr>
+<tr><td>Watching the time and oxygen level is a distraction</td><td>Put time, SpO<sub>2</sub> and force on the device screen, with colour and sound alerts</td></tr>
+<tr><td>No oxygen supply during intubation</td><td>Not addressed yet</td></tr></tbody></table></div></div></section>
+<section><div class="wrap"><h2>First proof of concept, 2021</h2>
+<p>I traced the airway in one CT scan, shaped a blade to follow it, and 3D printed it with a camera and light. A Raspberry Pi sent the picture to a monitor. With it, a breathing tube could be placed in a training manikin.</p>
+<div class="two"><figure><video controls preload="none" playsinline poster="../assets/img/vl-manikin.webp" width="960" height="540"><source src="../assets/vl-manikin.mp4" type="video/mp4"></video><figcaption>Placing a tube in a training manikin with the first prototype (50 seconds, no sound).</figcaption></figure>
+<figure><img class="tall" src="../assets/img/vl-v1-photo.webp" alt="3D printed prototype with its camera light on"><figcaption>The 3D printed prototype with its light on.</figcaption></figure></div></div></section>
+<section><div class="wrap"><h2>One self-contained device</h2>
+<div class="two"><div><p>The second version moved the screen and a smaller computer, a Raspberry Pi Zero 2 W, into the handle. The blade became a separate part on a hinge, with the pressure sensor between it and the body. This version is the basis of the patent application.</p></div>
+<div class="stage"><img src="../assets/img/vl-v2.webp" alt="CAD model of the second version"></div></div></div></section>
+<section><div class="wrap"><h2>A handle to hold and electronics to fit it</h2>
+<div class="two"><div class="stage"><img src="../assets/img/vl-v3.webp" alt="Render of the third version with a blue handle"></div>
+<div><p>The third version has a shaped handle with the battery inside it. I designed a circuit board that sits on the Raspberry Pi and combines the sensor input, battery charging, power supply, buzzer and display connection.</p>
+<figure><img src="../assets/img/vl-pcb.webp" alt="Layout of the custom circuit board"><figcaption>Layout of the custom circuit board.</figcaption></figure></div></div></div></section>
+<section><div class="wrap"><h2>Deciding what the screen shows</h2>
+<p>After the first prototype I asked one senior anaesthetist and two residents what they needed to see. This led to a warning in colour and sound when force, time or oxygen level is at risk. They did not agree on layout: two wanted everything on the device screen, and one wanted only force there. I kept both layouts as options.</p></div></section>
+<section><div class="wrap"><h2>Where it stands</h2>
+<p>The force sensing is being characterised on the bench with AutoCal, a calibration rig I developed for it. The device has been tried on a manikin and shown to clinicians. It has not been used on patients.</p>
+<div class="next"><a href="jacket.html">Next project: smart medical jacket</a><a href="../index.html#projects">All projects</a></div></div></section>
+</main>
+<footer class="foot" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p><a href="mailto:harshit.mourya@design.iitd.ac.in">harshit.mourya@design.iitd.ac.in</a></p>
+<p><a href="https://www.linkedin.com/in/harshit-mourya-iitd">LinkedIn</a></p>
+<p>Department of Design, Indian Institute of Technology Delhi</p>
+</div></footer>
+</body>
+</html>
