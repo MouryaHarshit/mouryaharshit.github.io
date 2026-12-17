@@ -69,3 +69,22 @@ svg text{font-family:Archivo,Arial,sans-serif}
  .steps{grid-template-columns:1fr 1fr}.bench ol{gap:.75rem;align-items:start}.bench span{font-size:.85rem}.bench b{font-size:.95rem}
  section{padding-top:3.5rem}.hero{padding-top:1.5rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.top nav{flex-wrap:wrap;gap:.4rem 1.5rem}
+.top nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--lamp);text-decoration-thickness:3px;text-underline-offset:.4em}
+.who{display:grid;grid-template-columns:1fr 14rem;gap:3rem;align-items:center}
+.who img{width:100%;border-radius:50%}
+.under{padding-bottom:2rem;margin:0}.bench ol{padding-bottom:1.2rem}
+.plain{margin:1.2rem 0 0;padding-left:1.2rem}.plain li{margin-top:.4rem}
+.rows{margin:1.5rem 0 0}.rows div{display:grid;grid-template-columns:13rem 1fr;gap:.2rem 2rem;padding:1rem 0;border-top:1px solid var(--line);max-width:60rem}
+.rows dt{color:var(--soft)}.rows dd{margin:0}.rows b{display:block;font-weight:640}
+.spec{margin:1.4rem 0 0}.spec div{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;padding:.55rem 0;border-top:1px solid var(--line)}
+.spec dt{color:var(--soft)}.spec dd{margin:0}
+.five{grid-template-columns:repeat(5,1fr)}.steps b{display:block}
+.viewer{background:var(--bench);padding-bottom:1.4rem}.viewer img{width:100%;max-width:30rem;margin:0 auto}
+.vbtn{display:flex;flex-wrap:wrap;gap:.5rem;padding:0 1.4rem}
+.vbtn button{font:600 .98rem Archivo,Arial,sans-serif;color:var(--ink);background:var(--paper);border:2px solid var(--line);padding:.5rem .9rem;cursor:pointer}
+.vbtn button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.viewer label{display:block;padding:1rem 1.4rem 0}.viewer input{display:block;width:100%;margin-top:.5rem;accent-color:var(--blue)}
+.key{list-style:none;margin:1rem 0 0;padding:0 1.4rem;font-size:.95rem}.key i{display:inline-block;width:.9rem;height:.9rem;margin-right:.5rem;vertical-align:-.1rem}
+@media(max-width:60rem){.five{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:46rem){.who{grid-template-columns:1fr;gap:1.2rem}.who img{width:8rem;order:-1}.rows div{grid-template-columns:1fr}.five{grid-template-columns:1fr 1fr}}
