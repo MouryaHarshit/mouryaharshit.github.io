@@ -8,7 +8,7 @@
 <meta property="og:title" content="Product design | Harshit Mourya">
 <meta property="og:description" content="Product design work by Harshit Mourya: video laryngoscope, smart medical jacket, hygiene system, calibration rig.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=dfdc5a26">
+<link rel="stylesheet" href="style.css?v=59d16cce">
 </head>
 <body>
 <header class="wrap top"><a class="name" href="index.html">Harshit Mourya</a>
@@ -24,8 +24,8 @@
 <li><b>Test and revise</b>Try it on the bench or with users, then change it.</li></ol></div></section>
 <section id="laryngoscope"><div class="wrap"><h2>Video laryngoscope</h2><div class="two">
 <div class="viewer" id="viewer"><img id="vimg" src="assets/view/a00.webp" width="640" height="640" alt="Laryngoscope CAD model, version 1">
-<div class="vbtn" role="group" aria-label="Choose a view"><button type="button" data-s="a" data-n="24" aria-pressed="true">Version 1</button><button type="button" data-s="b" data-n="24" aria-pressed="false">Version 2</button><button type="button" data-s="c" data-n="12" aria-pressed="false">Version 2 apart</button></div>
-<label><span id="vlab">Turn the model</span><input id="vr" type="range" min="0" max="24" value="0"></label>
+<div class="vbtn" role="group" aria-label="Choose a view"><button type="button" data-s="a" data-n="24" aria-pressed="true">Version 1</button><button type="button" data-s="p" data-n="1" aria-pressed="false">Version 2</button><button type="button" data-s="b" data-n="24" aria-pressed="false">Version 3</button><button type="button" data-s="c" data-n="12" aria-pressed="false">Version 3 apart</button></div>
+<label id="vl"><span id="vlab">Turn the model</span><input id="vr" type="range" min="0" max="24" value="0"></label>
 <ul class="key" id="vkey" hidden><li><i style="background:#3d5599"></i>Blade on its support</li><li><i style="background:#e6a12f"></i>Support plate</li><li><i style="background:#b4bfdd"></i>Handle and housing</li></ul></div>
 <div><p>A device for placing a breathing tube. Its blade is shaped from CT scans, and it shows the clinician how much force is being applied.</p>
 <dl class="spec"><div><dt>Sensing</dt><dd>Blade force, time and SpO<sub>2</sub>. <a href="projects/laryngoscope.html#force">See how force is measured</a></dd></div><div><dt>Screen</dt><dd>Camera view with colour and sound alerts</dd></div><div><dt>Electronics</dt><dd>Raspberry Pi Zero 2 W with a custom circuit board</dd></div><div><dt>Body</dt><dd>3D printed, with a separate blade</dd></div><div><dt>Status</dt><dd>First version tried on a manikin, force sensing being characterised on the bench</dd></div></dl>
@@ -49,7 +49,7 @@ function load(){if(c[s])return;c[s]=[];for(var i=0;i<n;i++){var k=new Image();k.
 function show(){im.src=src(+r.value)}
 r.addEventListener('input',function(){load();show()});r.addEventListener('pointerdown',load);
 document.querySelectorAll('.vbtn button').forEach(function(b){b.addEventListener('click',function(){s=b.dataset.s;n=+b.dataset.n;r.value=0;r.max=s==='c'?n-1:n;
-document.querySelectorAll('.vbtn button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});g('vlab').textContent=s==='c'?'Take it apart':'Turn the model';g('vkey').hidden=s!=='c';im.alt='Laryngoscope CAD model, '+b.textContent.toLowerCase();load();show()})})})();
+document.querySelectorAll('.vbtn button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});g('vlab').textContent=s==='c'?'Take it apart':'Turn the model';g('vkey').hidden=s!=='c';g('vl').style.visibility=s==='p'?'hidden':'visible';im.alt=(s==='p'?'Photo of laryngoscope ':'Laryngoscope CAD model, ')+b.textContent.toLowerCase();load();show()})})})();
 </script>
 </main>
 <footer class="foot" id="contact"><div class="wrap">
