@@ -106,3 +106,8 @@ svg text{font-family:Archivo,Arial,sans-serif}
 .bar{display:flex}.bar span{flex:1;padding:.5rem .7rem;font-size:.95rem}.bar b{display:block;font-size:1.35rem;font-weight:680}
 .bar .risk{background:#c4291a}
 .ui .uis{min-height:1.7em;font-weight:600}
+.frow{display:flex;align-items:center;gap:.7rem;padding:.6rem .7rem;font-size:.95rem}
+.frow>i{flex:1;height:.9rem;background:#3a4566}.frow>i>i{display:block;height:100%;width:24%;background:#7fa0f0;transition:width .35s}
+.frow b{font-size:1.35rem;font-weight:680;min-width:3.2rem;text-align:right}
+.frow.risk{background:#c4291a}.frow.risk>i{background:#7d1a10}.frow.risk>i>i{width:76%;background:#fff}
+@media(prefers-reduced-motion:reduce){.frow>i>i{transition:none}}
