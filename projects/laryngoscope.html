@@ -80,19 +80,19 @@ t.textContent=!v?'No push: the bump sits clear of the sensor.':f?'The bump press
 <p>Clinicians explained that the laryngoscope is held in the left hand. With the screen on the right side of the handle, it sits in the middle of their view. So I gave the screen its own housing on an arm to the right, and made the handle a rounded grip.</p>
 <p>It uses the same circuit board as prototype 4, and adds three things:</p>
 <ul class="plain"><li>A roller that sets the brightness of the light at the camera tip.</li><li>A USB-C port for charging.</li><li>A status light that shows on or off, charging and fully charged.</li></ul>
-<figure><div class="viewer big" id="xv"><img id="p5" src="../assets/view/x00.webp" width="1100" height="900" alt="Prototype 5 taken apart: front housing, screen, circuit board, Raspberry Pi, back housing, blade support and blade">
+<figure><div class="viewer big" id="xv"><img id="p5" src="../assets/view/s00.webp" width="1100" height="900" alt="Prototype 5 taken apart: front housing, screen, circuit board, Raspberry Pi, back housing, blade support and blade">
 <div class="vbtn"><button type="button" id="p5b">Put it together</button></div>
-<label>From exploded to assembled<input id="p5r" type="range" min="0" max="19" value="0"></label>
-<ul class="key cols"><li><i style="background:#e6a12f"></i>My circuit board (simplified)</li><li><i style="background:#2f7d55"></i>Raspberry Pi Zero 2 W</li><li><i style="background:#10182e"></i>Screen</li><li><i style="background:#f3f6fc"></i>Handle and screen housing, two halves</li><li><i style="background:#8092c4"></i>Blade support</li><li><i style="background:#3d5599"></i>Blade</li></ul></div><figcaption>CAD model of prototype 5. The battery and wiring are not shown.</figcaption></figure></div></section>
+<label>From exploded to assembled<input id="p5r" type="range" min="0" max="35" value="0"></label>
+<ul class="key cols"><li><i style="background:#e6a12f"></i>My circuit board (simplified)</li><li><i style="background:#2f7d55"></i>Raspberry Pi Zero 2 W</li><li><i style="background:#10182e"></i>Screen</li><li><i style="background:#f3f6fc"></i>Handle and screen housing, two halves</li><li><i style="background:#8092c4"></i>Blade support</li><li><i style="background:#3d5599"></i>Blade</li></ul></div><figcaption>CAD model of prototype 5. The handle goes together first, then the blade slides over its support and snaps into place. The battery and wiring are not shown.</figcaption></figure></div></section>
 <script>
 (function(){var m=document.getElementById('p5'),r=document.getElementById('p5r'),b=document.getElementById('p5b'),c=[],t;
-function u(i){return'../assets/view/x'+(i<10?'0':'')+i+'.webp'}
-function load(){if(c.length)return;for(var i=0;i<20;i++){var k=new Image();k.src=u(i);c.push(k)}}
-function show(){m.src=u(+r.value);b.textContent=+r.value>9?'Take it apart':'Put it together'}
+function u(i){return'../assets/view/s'+(i<10?'0':'')+i+'.webp'}
+function load(){if(c.length)return;for(var i=0;i<36;i++){var k=new Image();k.src=u(i);c.push(k)}}
+function show(){m.src=u(+r.value);b.textContent=+r.value>17?'Take it apart':'Put it together'}
 r.addEventListener('pointerdown',load);r.addEventListener('input',function(){clearInterval(t);load();show()});
-b.addEventListener('click',function(){load();clearInterval(t);var end=+r.value>9?0:19,d=end?1:-1;
+b.addEventListener('click',function(){load();clearInterval(t);var end=+r.value>17?0:35,d=end?1:-1;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches){r.value=end;show();return}
-t=setInterval(function(){r.value=+r.value+d;m.src=u(+r.value);if(+r.value===end){clearInterval(t);show()}},60)});
+var w=0;t=setInterval(function(){if(+r.value===17&&w<6){w++;return}r.value=+r.value+d;m.src=u(+r.value);if(+r.value===end){clearInterval(t);show()}},70)});
 if('IntersectionObserver'in window)new IntersectionObserver(function(e,o){if(e[0].isIntersecting){load();o.disconnect()}},{rootMargin:'600px'}).observe(m)})();
 </script>
 <section id="screen"><div class="wrap"><h2>Screen and alerts</h2>
