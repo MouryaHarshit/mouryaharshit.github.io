@@ -137,3 +137,8 @@ body:has(.shell) .top,body:has(.shell) .foot .wrap{max-width:88rem}
 .pdp{counter-reset:s -1;grid-template-columns:repeat(3,1fr);gap:1.6rem 1.5rem}
 .pdp .off{border-top-color:var(--line);color:var(--soft)}.pdp .off::before{color:var(--soft)}
 @media(max-width:46rem){.pdp{grid-template-columns:1fr}}
+.phase>.wrap::before{content:"";display:block;height:4px;background:var(--blue);margin-bottom:1.4rem}
+h3.sub{font-size:clamp(1.3rem,2.2vw,1.6rem);letter-spacing:-.005em}
+section:has(>.wrap>h3.sub){padding-top:2.8rem}
+.side ul ul{font-weight:600}.side ul ul .in{font-weight:400;padding-left:.9rem}
+.side ul ul{padding-left:1.2rem}.side ul ul a{font-size:.9rem;padding:.06rem 0}
