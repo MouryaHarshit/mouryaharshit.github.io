@@ -88,3 +88,9 @@ svg text{font-family:Archivo,Arial,sans-serif}
 .key{list-style:none;margin:1rem 0 0;padding:0 1.4rem;font-size:.95rem}.key i{display:inline-block;width:.9rem;height:.9rem;margin-right:.5rem;vertical-align:-.1rem}
 @media(max-width:60rem){.five{grid-template-columns:1fr 1fr 1fr}}
 @media(max-width:46rem){.who{grid-template-columns:1fr;gap:1.2rem}.who img{width:8rem;order:-1}.rows div{grid-template-columns:1fr}.five{grid-template-columns:1fr 1fr}}
+.mech{background:var(--bench);padding:1.5rem;max-width:58rem}
+.mctl{max-width:36rem;margin:0 auto}.mctl label{font-weight:640}
+.mctl input{display:block;width:100%;margin:.6rem 0 1rem;accent-color:var(--blue)}
+.read{height:1rem;background:var(--paper)}.read i{display:block;height:100%;width:0;background:#d2331f}
+.mctl p{min-height:3.2em}.mkey{display:none}
+@media(max-width:46rem){.mech{padding:1rem .75rem}#mech .lab{display:none}.mkey{display:block;padding:0}}

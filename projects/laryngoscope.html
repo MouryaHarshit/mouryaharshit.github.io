@@ -32,6 +32,35 @@
 <section><div class="wrap"><h2>One self-contained device</h2>
 <div class="two"><div><p>The second version moved the screen and a smaller computer, a Raspberry Pi Zero 2 W, into the handle. The blade became a separate part on a hinge, with the pressure sensor between it and the body. This version is the basis of the patent application.</p></div>
 <div class="stage"><img src="../assets/img/vl-v2.webp" alt="CAD model of the second version"></div></div></div></section>
+<section id="force"><div class="wrap"><h2>How the force is measured</h2>
+<p>The sensor never touches tissue. The blade is a sleeve that slides over a fixed support and snaps onto a pivot near the handle. When tissue pushes on the blade, the blade turns very slightly and a bump inside it presses on the sensor.</p>
+<figure class="mech"><svg id="mech" viewBox="110 0 790 490" role="img" aria-label="Section through the blade. The blade is a sleeve over a fixed support and pivots near the handle. A bump inside the blade sits just above a sensor on the support.">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2440"/></marker><clipPath id="lens"><circle cx="405" cy="349" r="40"/></clipPath>
+<g id="asm">
+<path d="M640 168L690 90L700 -5H790L780 120C776 190 750 232 722 252Z" fill="#c4cddf"/>
+<path d="M380 357C490 325 600 250 668 196L692 232C600 310 490 374 384 388Z" fill="#c4cddf" stroke="#4c5878" stroke-width="2"/>
+<path d="M386 353C492 321 602 246 672 190" fill="none" stroke="#e6a12f" stroke-width="3"/>
+<g class="blade"><path fill-rule="evenodd" d="M172 214L184 210C206 278 250 318 345 318C440 314 550 246 652 166L716 238C610 328 470 412 340 416C270 414 222 394 192 362C204 350 212 338 212 322C206 284 186 250 172 214ZM214 326C260 350 310 358 366 356L368 340L390 334L392 345L420 338L417 327C500 302 590 238 654 187L704 240C610 316 480 392 372 400L370 388C310 390 250 380 198 356Z" fill="#8296cb" stroke="#3d5599" stroke-width="2"/>
+<path d="M640 178L700 128A26 26 0 0 1 736 166L692 236Z" fill="#8296cb" stroke="#3d5599" stroke-width="2"/></g>
+<g class="pad"><path d="M386 351.5L424 340.5L425.500 346L387.500 357Z" fill="#e6a12f"/></g>
+<circle cx="716" cy="150" r="9" fill="#1b2440"/></g></defs>
+<use href="#asm"/>
+<path id="push" d="M178 120V196" stroke="#1b2440" stroke-width="5" marker-end="url(#ar)" opacity="0"/>
+<circle cx="405" cy="349" r="40" fill="none" stroke="#1b2440" stroke-width="2"/><path d="M377 320L300 226" stroke="#1b2440" stroke-width="2"/>
+<g transform="translate(330 120) scale(2.9) translate(-405 -349)"><circle cx="405" cy="349" r="40" fill="#dfe6f3"/><g clip-path="url(#lens)"><use href="#asm"/></g><circle cx="405" cy="349" r="40" fill="none" stroke="#1b2440" stroke-width="1"/></g>
+<g class="lab" font-size="21" fill="#1b2440"><g stroke="#4c5878" stroke-width="1.5" fill="none"><path d="M256 400V450"/><path d="M585 300L640 420"/><path d="M724 144L820 110V250H826"/><path d="M372 85L470 62"/><path d="M374 108L480 166"/></g>
+<text x="190" y="474">Blade, touches tissue</text><text x="600" y="444">Support, fixed to the handle</text><text x="814" y="276">Pivot</text><text x="476" y="68">Bump inside the blade</text><text x="486" y="178">Sensor</text></g></svg>
+<div class="mctl"><label for="mr">Push on the blade tip</label><input id="mr" type="range" min="0" max="100" value="0"><div class="read" aria-hidden="true"><i id="mb"></i></div><p id="mt" role="status">No push: the bump sits clear of the sensor.</p></div>
+<ul class="key mkey"><li><i style="background:#8296cb"></i>Blade, touches tissue, with a bump inside</li><li><i style="background:#c4cddf"></i>Support, fixed to the handle</li><li><i style="background:#e6a12f"></i>Sensor</li><li><i style="background:#1b2440"></i>Pivot</li></ul></figure>
+<figcaption>Simplified from the figures in Indian Patent Application 202311010717. The movement is exaggerated, and the bar shows the principle, not measured values.</figcaption>
+<p>The blade works as a lever. The bump is closer to the pivot than the tip is, so a small push at the tip gives a larger push on the sensor.</p></div></section>
+<script>
+(function(){var r=document.getElementById('mr'),b=document.querySelector('#asm .blade'),p=document.getElementById('push'),d=document.querySelector('#asm .pad path'),m=document.getElementById('mb'),t=document.getElementById('mt');
+r.addEventListener('input',function(){var v=r.value/100,c=Math.min(v/.2,1),f=Math.max(0,(v-.2)/.8);
+b.setAttribute('transform','rotate('+(-.98*c)+' 716 150)');p.setAttribute('opacity',v?Math.min(1,.35+v):0);p.setAttribute('d','M178 '+(170-80*v)+'V'+(196+9*c));
+d.setAttribute('fill',f?'rgb('+Math.round(230-20*f)+','+Math.round(161-110*f)+','+Math.round(47-10*f)+')':'#e6a12f');m.style.width=(f*100)+'%';
+t.textContent=!v?'No push: the bump sits clear of the sensor.':f?'The bump presses on the sensor. A harder push gives a higher reading.':'The blade turns on its pivot and the bump moves towards the sensor.'})})();
+</script>
 <section><div class="wrap"><h2>A handle to hold and electronics to fit it</h2>
 <div class="two"><div class="stage"><img src="../assets/img/vl-v3.webp" alt="Render of the third version with a blue handle"></div>
 <div><p>The third version has a shaped handle with the battery inside it. I designed a circuit board that sits on the Raspberry Pi and combines the sensor input, battery charging, power supply, buzzer and display connection.</p>
@@ -39,7 +68,7 @@
 <section><div class="wrap"><h2>Deciding what the screen shows</h2>
 <p>After the first prototype I asked one senior anaesthetist and two residents what they needed to see. This led to a warning in colour and sound when force, time or oxygen level is at risk. They did not agree on layout: two wanted everything on the device screen, and one wanted only force there. I kept both layouts as options.</p></div></section>
 <section><div class="wrap"><h2>Where it stands</h2>
-<p>The force sensing is being characterised on the bench with AutoCal, a calibration rig I developed for it. The device has been tried on a manikin and shown to clinicians. It has not been used on patients.</p>
+<p>The force sensing is being characterised on the bench with AutoCal, a calibration rig I developed for it. The first version was tried on a manikin, and the device has been shown to clinicians. It has not been used on patients.</p>
 <div class="next"><a href="jacket.html">Next project: smart medical jacket</a><a href="../design.html">All product design work</a></div></div></section>
 </main>
 <footer class="foot" id="contact"><div class="wrap">
