@@ -113,3 +113,4 @@ svg text{font-family:Archivo,Arial,sans-serif}
 @media(prefers-reduced-motion:reduce){.frow>i>i{transition:none}}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}.trio img{width:100%;aspect-ratio:4/3;object-fit:cover}.trio figure{margin-top:1.2rem}
 @media(max-width:46rem){.trio{grid-template-columns:1fr}.bench ol{grid-template-columns:1fr 1fr;gap:1.5rem 1rem}.bench{background:var(--bench);padding-top:1.5rem}.bench img{height:11rem}}
+strong{font-weight:660;color:var(--ink)}
