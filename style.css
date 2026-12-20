@@ -114,3 +114,20 @@ svg text{font-family:Archivo,Arial,sans-serif}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}.trio img{width:100%;aspect-ratio:4/3;object-fit:cover}.trio figure{margin-top:1.2rem}
 @media(max-width:46rem){.trio{grid-template-columns:1fr}.bench ol{grid-template-columns:1fr 1fr;gap:1.5rem 1rem}.bench{background:var(--bench);padding-top:1.5rem}.bench img{height:11rem}}
 strong{font-weight:660;color:var(--ink)}
+/* product panel on the design and project pages */
+body:has(.shell) .top,body:has(.shell) .foot .wrap{max-width:88rem}
+.shell{max-width:88rem;margin:0 auto;display:grid;grid-template-columns:18rem minmax(0,1fr);gap:1.5rem;padding-left:1.5rem}
+.shell .wrap{max-width:66rem;margin:0}
+.shell h1{font-size:clamp(2.1rem,3.6vw,3rem)}
+.side{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:2rem 0 1.5rem}
+.side p{margin:0 0 .6rem;font-weight:640;font-size:1.2rem}
+.side ul{list-style:none;margin:0;padding:0}
+.side>ul>li+li{margin-top:.6rem}
+.prod{display:grid;grid-template-columns:5rem 1fr;gap:.9rem;align-items:center;background:var(--bench);color:var(--ink);padding:.6rem;font-weight:600;line-height:1.25;text-decoration:none}
+.prod img{width:5rem;height:4rem;object-fit:contain;background:var(--paper);padding:.2rem}
+.prod:hover span{text-decoration:underline}
+.prod[aria-current]{background:var(--blue);color:#fff}
+.side ul ul{padding:.5rem 0 .4rem 6.5rem}
+.side ul ul a{display:block;padding:.16rem 0;font-size:.95rem;line-height:1.35;color:var(--ink);text-decoration:none}
+.side ul ul a:hover{text-decoration:underline}
+@media(max-width:60rem){.shell{display:block;padding:0}.side{position:static;max-height:none;padding:0 1.5rem}.side ul ul{display:none}}

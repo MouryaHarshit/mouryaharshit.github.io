@@ -8,24 +8,24 @@
 <meta property="og:title" content="Video laryngoscope | Harshit Mourya">
 <meta property="og:description" content="A video laryngoscope designed around Indian airway anatomy, with built-in force sensing.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../style.css?v=ae5932b3">
+<link rel="stylesheet" href="../style.css?v=e76d8949">
 </head>
 <body>
 <header class="wrap top"><a class="name" href="../index.html">Harshit Mourya</a>
 <nav aria-label="Main"><a href="../index.html">Home</a><a href="../design.html" aria-current="page">Product design</a><a href="../research.html">Research</a><a href="#contact">Contact</a></nav></header>
 <main>
-
+<div class="shell"><nav class="side" aria-label="Products"><p>Products</p><ul><li><a class="prod" href="../projects/laryngoscope.html" aria-current="page"><img src="../assets/img/vl-v3.webp" alt=""><span>Video laryngoscope</span></a><ul><li><a href="#clinician-needs">Clinician needs</a></li><li><a href="#prototype-1">Prototype 1</a></li><li><a href="#prototype-2">Prototype 2</a></li><li><a href="#prototype-3">Prototype 3</a></li><li><a href="#force">Force sensing</a></li><li><a href="#prototype-4">Prototype 4</a></li><li><a href="#electronics">Electronics</a></li><li><a href="#screen">Screen and alerts</a></li><li><a href="#where-it-stands">Where it stands</a></li></ul></li><li><a class="prod" href="../projects/jacket.html"><img src="../assets/img/jacket-cad.webp" alt=""><span>Smart medical jacket</span></a></li><li><a class="prod" href="../projects/ration.html"><img src="../assets/img/ration-prototype.webp" alt=""><span>Ration centre hygiene system</span></a></li></ul></nav><div class="col">
 <div class="wrap intro"><h1>Video laryngoscope for Indian airway anatomy</h1>
 <p>A laryngoscope holds the airway open so that a breathing tube can be placed. This one is shaped from CT scans of Indian patients and shows the force being applied.</p>
 <dl class="facts"><div><dt>Work</dt><dd>PhD project, IIT Delhi with AIIMS Delhi</dd></div><div><dt>Since</dt><dd>2021</dd></div><div><dt>Patent</dt><dd>Application under examination</dd></div></dl></div>
-<section><div class="wrap"><h2>What clinicians told me</h2>
+<section id="clinician-needs"><div class="wrap"><h2>What clinicians told me</h2>
 <p>I observed more than 30 intubations at AIIMS Delhi and interviewed 15 anaesthetists. Their problems set the direction of the design.</p>
 <div class="scroll"><table><thead><tr><th scope="col">Problem raised</th><th scope="col">What I did about it</th></tr></thead><tbody>
 <tr><td>Blade sizes felt unsuitable for their patients, and choosing a size was hard</td><td>Studied airway shape in CT scans of 118 patients to derive blade shapes</td></tr>
 <tr><td>No way to know the force on the tissue</td><td>Built a force sensor into the blade</td></tr>
 <tr><td>Watching the time and oxygen level is a distraction</td><td>Put time, SpO<sub>2</sub> and force on the device screen, with colour and sound alerts</td></tr>
 <tr><td>No oxygen supply during intubation</td><td>Not addressed yet</td></tr></tbody></table></div></div></section>
-<section><div class="wrap"><h2>Prototype 1: proof of concept, 2021</h2>
+<section id="prototype-1"><div class="wrap"><h2>Prototype 1: proof of concept, 2021</h2>
 <p>The device grew in a spiral: build a prototype, learn from it, and use that to set the goal of the next one. I have built four so far.</p>
 <p>I traced the airway in one CT scan, shaped a blade to follow it, and 3D printed it with a camera and light. A Raspberry Pi sent the picture to a monitor. With it, a breathing tube could be placed in a training manikin.</p>
 <div class="two"><figure><video controls preload="none" playsinline poster="../assets/img/vl-manikin.webp" width="960" height="540"><source src="../assets/vl-manikin.mp4" type="video/mp4"></video><figcaption>Placing a tube in a training manikin with the first prototype (50 seconds, no sound).</figcaption></figure>
@@ -35,7 +35,7 @@
 <figure><img src="../assets/img/vl-p2.webp" alt="Second prototype lying on its side, showing the screen in the top part and the camera inside the curved blade"><figcaption>Prototype 2. The screen sits in the top part and the camera is inside the blade.</figcaption></figure>
 <div class="trio"><figure><img src="../assets/img/vl-p2-sensor.webp" alt="Round force sensor taped to the blade with two wires"><figcaption>The force sensor on the blade surface.</figcaption></figure><figure><img src="../assets/img/vl-p2-camera.webp" alt="Camera module held in the open side of the blade near the tip"><figcaption>The camera module held near the blade tip.</figcaption></figure><figure><img src="../assets/img/vl-p2-ports.webp" alt="Open end of the top part showing the Raspberry Pi ports and cables"><figcaption>The Raspberry Pi 4 inside the top part.</figcaption></figure></div>
 <p>It also showed the next problem to solve: on the blade surface, the sensor and its wires would touch tissue.</p></div></section>
-<section><div class="wrap"><h2>Prototype 3: the sensor moves inside</h2>
+<section id="prototype-3"><div class="wrap"><h2>Prototype 3: the sensor moves inside</h2>
 <div class="two"><div><p>The blade became a separate part on a hinge, which let me move the force sensor from the blade surface to the inside. A smaller computer, a Raspberry Pi Zero 2 W, replaced the Raspberry Pi 4. This prototype is the basis of the patent application.</p></div>
 <div class="stage"><img src="../assets/img/vl-v2.webp" alt="CAD model of prototype 3"></div></div></div></section>
 <section id="force"><div class="wrap"><h2>How the force is measured</h2>
@@ -67,7 +67,7 @@ b.setAttribute('transform','rotate('+(-.98*c)+' 716 150)');p.setAttribute('opaci
 d.setAttribute('fill',f?'rgb('+Math.round(230-20*f)+','+Math.round(161-110*f)+','+Math.round(47-10*f)+')':'#e6a12f');m.style.width=(f*100)+'%';
 t.textContent=!v?'No push: the bump sits clear of the sensor.':f?'The bump presses on the sensor. A harder push gives a higher reading.':'The blade turns on its pivot and the bump moves towards the sensor.'})})();
 </script>
-<section><div class="wrap"><h2>Prototype 4: a handle shaped for the hand</h2>
+<section id="prototype-4"><div class="wrap"><h2>Prototype 4: a handle shaped for the hand</h2>
 <div class="two"><div class="stage"><img src="../assets/img/vl-v3.webp" alt="Render of prototype 4 with a blue handle"></div>
 <div><p>Prototype 4 replaces the box with a shaped handle. The screen sits at the top, facing the user, and the battery is inside the grip.</p></div></div></div></section>
 <section id="electronics"><div class="wrap"><h2>Electronics</h2>
@@ -94,9 +94,9 @@ b.parentNode.querySelectorAll('button').forEach(function(x){x.setAttribute('aria
 u.querySelectorAll('.bar span,.frow').forEach(function(s){var on=r&&s.classList.contains(r);s.classList.toggle('risk',!!on);var v=s.querySelector('b');v.textContent=on?v.dataset.x:v.dataset.n});
 document.getElementById('uis').textContent=r?m[r]+': the reading turns red and the buzzer sounds.':'No alert.'})})})();
 </script>
-<section><div class="wrap"><h2>Where it stands</h2>
+<section id="where-it-stands"><div class="wrap"><h2>Where it stands</h2>
 <p>The force sensing is being characterised on the bench with AutoCal, a calibration rig I developed for it. Prototype 1 was tried on a manikin, and the device has been shown to clinicians. It has not been used on patients.</p>
-<div class="next"><a href="jacket.html">Next project: smart medical jacket</a><a href="../design.html">All product design work</a></div></div></section>
+<div class="next"><a href="jacket.html">Next project: smart medical jacket</a><a href="../design.html">All product design work</a></div></div></section></div></div>
 </main>
 <footer class="foot" id="contact"><div class="wrap">
 <h2>Contact</h2>
