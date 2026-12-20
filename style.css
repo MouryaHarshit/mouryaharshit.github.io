@@ -22,7 +22,7 @@ p{margin:.8rem 0 0;max-width:65ch}
 .hero h1{max-width:19ch}
 .hero p{font-size:1.2rem;color:var(--soft);max-width:54ch}
 .bench{margin-top:2.5rem;background:linear-gradient(var(--paper) 0 34%,var(--bench) 34%)}
-.bench ol{list-style:none;margin:0;padding:0 0 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem 2rem;align-items:start}
+.bench ol{list-style:none;margin:0;padding:0 0 2rem;display:grid;grid-template-columns:repeat(5,1fr);gap:1rem 1.5rem;align-items:start}
 .bench img{height:clamp(9rem,25vw,20rem);width:auto;margin:0 auto;max-width:100%;object-fit:contain;object-position:bottom}
 .bench span{display:block;margin-top:1rem;font-size:.98rem;color:var(--soft);line-height:1.4}
 .bench b{display:block;color:var(--ink);font-size:1.1rem}
@@ -133,3 +133,4 @@ body:has(.shell) .top,body:has(.shell) .foot .wrap{max-width:88rem}
 @media(max-width:60rem){.shell{display:block;padding:0}.side{position:static;max-height:none;padding:0 1.5rem}.side ul ul{display:none}}
 .viewer.big{max-width:46rem}.viewer.big img{max-width:40rem}
 .key.cols{columns:2;gap:1.5rem}.key.cols li{break-inside:avoid}
+#vimg{aspect-ratio:1;object-fit:contain}

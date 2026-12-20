@@ -8,13 +8,13 @@
 <meta property="og:title" content="Product design | Harshit Mourya">
 <meta property="og:description" content="Product design work by Harshit Mourya: video laryngoscope, smart medical jacket, hygiene system, calibration rig.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=298ba009">
+<link rel="stylesheet" href="style.css?v=1fbcb720">
 </head>
 <body>
 <header class="wrap top"><a class="name" href="index.html">Harshit Mourya</a>
 <nav aria-label="Main"><a href="index.html">Home</a><a href="design.html" aria-current="page">Product design</a><a href="research.html">Research</a><a href="#contact">Contact</a></nav></header>
 <main>
-<div class="shell"><nav class="side" aria-label="Products"><p>Products</p><ul><li><a class="prod" href="projects/laryngoscope.html"><img src="assets/img/vl-v3.webp" alt=""><span>Video laryngoscope</span></a></li><li><a class="prod" href="projects/jacket.html"><img src="assets/img/jacket-cad.webp" alt=""><span>Smart medical jacket</span></a></li><li><a class="prod" href="projects/ration.html"><img src="assets/img/ration-prototype.webp" alt=""><span>Ration centre hygiene system</span></a></li></ul></nav><div class="col">
+<div class="shell"><nav class="side" aria-label="Products"><p>Products</p><ul><li><a class="prod" href="projects/laryngoscope.html"><img src="assets/img/vl-p5.webp" alt=""><span>Video laryngoscope</span></a></li><li><a class="prod" href="projects/jacket.html"><img src="assets/img/jacket-cad.webp" alt=""><span>Smart medical jacket</span></a></li><li><a class="prod" href="projects/ration.html"><img src="assets/img/ration-prototype.webp" alt=""><span>Ration centre hygiene system</span></a></li></ul></nav><div class="col">
 <div class="wrap intro"><h1>Product design</h1><p>Devices I have taken from a user need to something that can be held, worn or tested.</p></div>
 <section><div class="wrap"><h2>How I design</h2><ol class="steps five">
 <li><b>Watch and ask</b>Observe the procedure and interview the people who do it.</li>
@@ -23,9 +23,9 @@
 <li><b>Build it</b>Print, mould, wire and code a working prototype.</li>
 <li><b>Test and revise</b>Try it on the bench or with users, then change it.</li></ol></div></section>
 <section id="laryngoscope"><div class="wrap"><h2>Video laryngoscope</h2><div class="two">
-<div class="viewer" id="viewer"><img id="vimg" src="assets/view/a00.webp" width="640" height="640" alt="Laryngoscope CAD model, prototype 1">
-<div class="vbtn" role="group" aria-label="Choose a view"><button type="button" data-s="a" data-n="24" aria-pressed="true">Prototype 1</button><button type="button" data-s="p" data-n="1" aria-pressed="false">Prototype 2</button><button type="button" data-s="b" data-n="24" aria-pressed="false">Prototype 3</button><button type="button" data-s="c" data-n="12" aria-pressed="false">Prototype 3 apart</button></div>
-<label id="vl"><span id="vlab">Turn the model</span><input id="vr" type="range" min="0" max="24" value="0"></label>
+<div class="viewer" id="viewer"><img id="vimg" src="assets/view/s00.webp" width="640" height="640" alt="Laryngoscope CAD model, prototype 5, taken apart">
+<div class="vbtn" role="group" aria-label="Choose a view"><button type="button" data-s="a" data-n="24" aria-pressed="false">Prototype 1</button><button type="button" data-s="p" data-n="1" aria-pressed="false">Prototype 2</button><button type="button" data-s="b" data-n="24" aria-pressed="false">Prototype 3</button><button type="button" data-s="c" data-n="12" aria-pressed="false">Prototype 3 apart</button><button type="button" data-s="q" data-n="1" aria-pressed="false">Prototype 4</button><button type="button" data-s="s" data-n="36" aria-pressed="true">Prototype 5</button></div>
+<label id="vl"><span id="vlab">Put it together</span><input id="vr" type="range" min="0" max="35" value="0"></label>
 <ul class="key" id="vkey" hidden><li><i style="background:#3d5599"></i>Blade on its support</li><li><i style="background:#e6a12f"></i>Support plate</li><li><i style="background:#b4bfdd"></i>Handle and housing</li></ul></div>
 <div><p>A device for placing a breathing tube. Its blade is shaped from CT scans, and it shows the clinician how much force is being applied.</p>
 <dl class="spec"><div><dt>Sensing</dt><dd>Blade force, time and SpO<sub>2</sub>. <a href="projects/laryngoscope.html#force">See how force is measured</a></dd></div><div><dt>Screen</dt><dd>Camera view with colour and sound alerts</dd></div><div><dt>Electronics</dt><dd>Raspberry Pi Zero 2 W with a circuit board I designed and assembled</dd></div><div><dt>Body</dt><dd>3D printed, with a separate blade</dd></div><div><dt>Status</dt><dd>Prototype 1 tried on a manikin, force sensing being characterised on the bench</dd></div></dl>
@@ -43,13 +43,13 @@
 <article><h3>Silicone tongue model</h3><p>I measured a tongue from CT, modelled it in CAD, 3D printed a two-part mould, cast it in silicone and ran compression tests on the cast.</p>
 <div class="pair"><img src="assets/img/tongue-mould.webp" alt="Open two-part 3D printed mould"><img src="assets/img/tongue-cast.webp" alt="Cast silicone tongue"></div></article></div></div></section>
 <script>
-(function(){var g=document.getElementById.bind(document),im=g('vimg'),r=g('vr'),s='a',n=24,c={};
-function two(i){return(i<10?'0':'')+i}function src(i){return'assets/view/'+s+two(s==='c'?i:i%n)+'.webp'}
+(function(){var g=document.getElementById.bind(document),im=g('vimg'),r=g('vr'),s='s',n=36,c={};
+function two(i){return(i<10?'0':'')+i}function src(i){return'assets/view/'+s+two(s==='c'||s==='s'?i:i%n)+'.webp'}
 function load(){if(c[s])return;c[s]=[];for(var i=0;i<n;i++){var k=new Image();k.src=src(i);c[s].push(k)}}
 function show(){im.src=src(+r.value)}
 r.addEventListener('input',function(){load();show()});r.addEventListener('pointerdown',load);
-document.querySelectorAll('.vbtn button').forEach(function(b){b.addEventListener('click',function(){s=b.dataset.s;n=+b.dataset.n;r.value=0;r.max=s==='c'?n-1:n;
-document.querySelectorAll('.vbtn button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});g('vlab').textContent=s==='c'?'Take it apart':'Turn the model';g('vkey').hidden=s!=='c';g('vl').style.visibility=s==='p'?'hidden':'visible';im.alt=(s==='p'?'Photo of laryngoscope ':'Laryngoscope CAD model, ')+b.textContent.toLowerCase();load();show()})})})();
+document.querySelectorAll('.vbtn button').forEach(function(b){b.addEventListener('click',function(){s=b.dataset.s;n=+b.dataset.n;r.value=0;r.max=s==='c'||s==='s'?n-1:n;
+document.querySelectorAll('.vbtn button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});g('vlab').textContent=s==='c'?'Take it apart':s==='s'?'Put it together':'Turn the model';g('vkey').hidden=s!=='c';g('vl').style.visibility=n<2?'hidden':'visible';im.alt=(s==='p'?'Photo of laryngoscope ':'Laryngoscope CAD model, ')+b.textContent.toLowerCase();load();show()})})})();
 </script></div></div>
 </main>
 <footer class="foot" id="contact"><div class="wrap">
