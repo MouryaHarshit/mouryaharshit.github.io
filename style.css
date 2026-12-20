@@ -94,3 +94,15 @@ svg text{font-family:Archivo,Arial,sans-serif}
 .read{height:1rem;background:var(--paper)}.read i{display:block;height:100%;width:0;background:#d2331f}
 .mctl p{min-height:3.2em}.mkey{display:none}
 @media(max-width:46rem){.mech{padding:1rem .75rem}#mech .lab{display:none}.mkey{display:block;padding:0}}
+.pcb{position:relative}.pcb img{width:100%}
+.pcb span{position:absolute;transform:translate(-50%,-50%);width:1.6rem;height:1.6rem;border-radius:50%;background:#fff;color:var(--ink);border:2px solid var(--ink);font-size:.85rem;font-weight:680;display:grid;place-items:center;line-height:1}
+.parts{columns:2;gap:1.5rem;margin:1rem 0 0;padding-left:1.6rem;font-size:.98rem}.parts li{break-inside:avoid;padding:.1rem 0}
+.ui{background:var(--bench);padding:1.5rem;margin-top:1.8rem;max-width:58rem}
+.uic{display:grid;gap:.8rem}.ui .vbtn{padding:0}
+.scr{display:flex;flex-wrap:wrap;gap:1.5rem 2rem;align-items:start;margin-top:1.5rem}
+.scr h3{font-size:1rem;margin-bottom:.5rem}
+.dev{flex:0 1 26rem;min-width:0}.ext{flex:0 1 15rem;display:none}.ui[data-l=b] .ext{display:block}.ui[data-l=b] .in{display:none}
+.lcd{background:#0d1428;border:.6rem solid var(--ink);color:#fff}.lcd svg{width:100%;aspect-ratio:16/10}
+.bar{display:flex}.bar span{flex:1;padding:.5rem .7rem;font-size:.95rem}.bar b{display:block;font-size:1.35rem;font-weight:680}
+.bar .risk{background:#c4291a}
+.ui .uis{min-height:1.7em;font-weight:600}
