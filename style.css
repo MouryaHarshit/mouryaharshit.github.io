@@ -142,3 +142,7 @@ h3.sub{font-size:clamp(1.3rem,2.2vw,1.6rem);letter-spacing:-.005em}
 section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .side ul ul{font-weight:600}.side ul ul .in{font-weight:400;padding-left:.9rem}
 .side ul ul{padding-left:1.2rem}.side ul ul a{font-size:.9rem;padding:.06rem 0}
+.pdp{grid-template-columns:repeat(5,1fr)}
+@media(max-width:75rem){.pdp{grid-template-columns:repeat(3,1fr)}}@media(max-width:46rem){.pdp{grid-template-columns:1fr}}
+.part{margin-top:2.4rem}.part h4{margin:0;font-size:1.15rem;font-weight:640;font-stretch:112%}
+.part .mech{max-width:42rem;margin-top:1.2rem}.part p{font-size:1rem}
