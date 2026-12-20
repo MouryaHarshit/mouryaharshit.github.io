@@ -132,3 +132,4 @@ body:has(.shell) .top,body:has(.shell) .foot .wrap{max-width:88rem}
 .side ul ul a:hover{text-decoration:underline}
 @media(max-width:60rem){.shell{display:block;padding:0}.side{position:static;max-height:none;padding:0 1.5rem}.side ul ul{display:none}}
 .viewer.big{max-width:46rem}.viewer.big img{max-width:40rem}
+.key.cols{columns:2;gap:1.5rem}.key.cols li{break-inside:avoid}
