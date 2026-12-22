@@ -170,3 +170,6 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .cn[aria-pressed=false]{background:var(--blue);color:#fff}
 .st{margin:.3rem 0 .4rem;font-size:.8rem;color:var(--soft)}
 .phone.off .ab{opacity:.45}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.pair img,.cadfig img{background:var(--bench);padding:1rem;width:100%;height:20rem;object-fit:contain}
+.cadfig img{height:24rem}

@@ -8,7 +8,7 @@
 <meta property="og:title" content="Video laryngoscope | Harshit Mourya">
 <meta property="og:description" content="A video laryngoscope designed around Indian airway anatomy, with built-in force sensing.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../style.css?v=36bd7d91">
+<link rel="stylesheet" href="../style.css?v=6a52177f">
 </head>
 <body>
 <header class="wrap top"><a class="name" href="../index.html">Harshit Mourya</a>
@@ -33,12 +33,13 @@
 <section id="prototype-1"><div class="wrap"><h3 class="sub">Prototype 1: proof of concept, 2021</h3>
 <p>I traced the airway in one CT scan, shaped a blade to follow it, and 3D printed it with a camera and light. A Raspberry Pi sent the picture to a monitor. With it, a breathing tube could be placed in a training manikin.</p>
 <div class="two"><figure><video controls preload="none" playsinline poster="../assets/img/vl-manikin.webp" width="960" height="540"><source src="../assets/vl-manikin.mp4" type="video/mp4"></video><figcaption>Placing a tube in a training manikin with the first prototype (50 seconds, no sound).</figcaption></figure>
-<figure><img class="tall" src="../assets/img/vl-v1-photo.webp" alt="3D printed prototype with its camera light on"><figcaption>The 3D printed prototype with its light on.</figcaption></figure></div></div></section>
+<div class="pair"><figure><img src="../assets/img/vl-p1-cad.webp" width="544" height="688" alt="CAD model of prototype 1: an open channel handle and a curved blade"><figcaption>CAD model.</figcaption></figure><figure><img src="../assets/img/vl-v1-photo.webp" alt="3D printed prototype with its camera light on"><figcaption>The 3D printed prototype with its light on.</figcaption></figure></div></div></div></section>
 <section class="phase" id="system-level-design"><div class="wrap"><h2>System-level design</h2>
 <p>Prototypes 2 and 3 settled the main modules and how they connect: handle, fixed support, separate blade and force sensor.</p></div></section>
 <section id="prototype-2"><div class="wrap"><h3 class="sub">Prototype 2: computer, screen and force sensor added</h3>
 <p>I redesigned the top part to hold the computer, a Raspberry Pi 4, and a screen, so the device no longer needed a monitor. I also placed a force-sensing resistor on the blade to get a first force reading. Only the power source stayed outside.</p>
-<figure><img src="../assets/img/vl-p2.webp" alt="Second prototype lying on its side, showing the screen in the top part and the camera inside the curved blade"><figcaption>Prototype 2. The screen sits in the top part and the camera is inside the blade.</figcaption></figure>
+<div class="two"><figure class="cadfig"><img src="../assets/img/vl-v1.webp" width="443" height="760" alt="CAD model of prototype 2: a box top that holds the computer and screen, on a curved blade"><figcaption>CAD model of prototype 2.</figcaption></figure>
+<figure><img src="../assets/img/vl-p2.webp" alt="Second prototype lying on its side, showing the screen in the top part and the camera inside the curved blade"><figcaption>Prototype 2. The screen sits in the top part and the camera is inside the blade.</figcaption></figure></div>
 <div class="trio"><figure><img src="../assets/img/vl-p2-sensor.webp" alt="Round force sensor taped to the blade with two wires"><figcaption>The force sensor on the blade surface.</figcaption></figure><figure><img src="../assets/img/vl-p2-camera.webp" alt="Camera module held in the open side of the blade near the tip"><figcaption>The camera module held near the blade tip.</figcaption></figure><figure><img src="../assets/img/vl-p2-ports.webp" alt="Open end of the top part showing the Raspberry Pi ports and cables"><figcaption>The Raspberry Pi 4 inside the top part.</figcaption></figure></div>
 <p>It also showed the next problem to solve: on the blade surface, the sensor and its wires would touch tissue.</p></div></section>
 <section id="prototype-3"><div class="wrap"><h3 class="sub">Prototype 3: the sensor moves inside</h3>
