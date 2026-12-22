@@ -39,7 +39,7 @@
 <div class="ab"><p class="al">Temperature</p><div class="seg" role="group" aria-label="Temperature level"><button type="button" aria-pressed="false">Low</button><button type="button" aria-pressed="true">Medium</button><button type="button" aria-pressed="false">High</button></div></div>
 <div class="ab"><label class="al" for="vib">Massage intensity</label><input id="vib" type="range" min="0" max="10" value="6"></div>
 <div class="ab"><p class="al">Support pressure</p><div class="pr"><button type="button" aria-label="Decrease pressure">&minus;</button><output id="prv">4</output><span class="u">kPa</span><button type="button" aria-label="Increase pressure">+</button></div></div>
-</div><figcaption>The app screen, recreated from memory. The original was not kept. Values are examples.</figcaption></figure></div>
+</div></figure></div>
 <script>
 (function(){var c=document.getElementById('cn'),t=document.getElementById('cst'),ph=c.closest('.phone');c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);c.textContent=on?'Disconnect':'Connect';t.textContent=on?'Connected':'Not connected';ph.classList.toggle('off',!on);ph.querySelectorAll('.ab button,.ab input').forEach(function(x){x.disabled=!on})})})();
 (function(){var g=document.querySelectorAll('.seg button');g.forEach(function(b){b.addEventListener('click',function(){g.forEach(function(x){x.setAttribute('aria-pressed',x===b)})})});
