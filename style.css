@@ -164,3 +164,4 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .pr button{font-size:1.2rem;padding:.15rem 0}
 .pr output{display:block;text-align:center;font-weight:680;font-size:1.3rem;background:var(--paper);border:1px solid var(--line);padding:.25rem 0}
 .app figcaption{max-width:16.5rem}
+.pr{grid-template-columns:2.4rem 1fr auto 2.4rem}.pr .u{font-size:.85rem;font-weight:600}
