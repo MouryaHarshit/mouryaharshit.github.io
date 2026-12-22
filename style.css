@@ -146,3 +146,7 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 @media(max-width:75rem){.pdp{grid-template-columns:repeat(3,1fr)}}@media(max-width:46rem){.pdp{grid-template-columns:1fr}}
 .part{margin-top:2.4rem}.part h4{margin:0;font-size:1.15rem;font-weight:640;font-stretch:112%}
 .part .mech{max-width:42rem;margin-top:1.2rem}.part p{font-size:1rem}
+.side .sm{margin-top:1.6rem;font-size:1rem}
+.side .smb{display:block;padding:.3rem 0 .3rem .7rem;border-left:3px solid var(--line);color:var(--ink);text-decoration:none;font-weight:560}
+.side .smb:hover{text-decoration:underline}.side .smb[aria-current]{border-left-color:var(--blue);color:var(--blue)}
+.small article>img{width:100%;margin-top:.8rem}
