@@ -187,3 +187,11 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .apps .app img{width:100%;max-height:30rem;object-fit:contain;background:var(--bench)}
 .apps .appwrap{display:block}
 .apps .app figcaption{max-width:18rem}
+.apps{grid-template-columns:repeat(3,minmax(0,16.5rem));gap:2rem}
+.apps .app img{max-height:none;height:auto}
+.p1{background:#e9f7f9;padding:1.6rem .9rem 1.8rem;display:flex;flex-direction:column;gap:.9rem}
+.p1 .z{display:grid;grid-template-columns:6.4rem 1fr;gap:.6rem;align-items:center}
+.p1 .z.top{grid-template-columns:1fr;justify-items:center;margin:.4rem 0}
+.p1 button{font:600 .78rem Archivo,Arial,sans-serif;letter-spacing:.02em;background:#f4f4f4;color:#333;border:1px solid #c9cfd6;box-shadow:0 1px 2px rgba(0,0,0,.18);padding:.45rem .5rem;cursor:pointer}
+.p1 .tg[aria-pressed=false]{color:#8a8f96;background:#e6e8ea}
+.p1 input[type=range]{width:100%;accent-color:#c62828}
