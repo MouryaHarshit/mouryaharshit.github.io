@@ -173,3 +173,9 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
 .pair img,.cadfig img{background:var(--bench);padding:1rem;width:100%;height:20rem;object-fit:contain}
 .cadfig img{height:24rem}
+/* device screen: camera view fills at least 80% of the screen */
+.dev .lcd{display:grid;grid-template-columns:1fr auto;grid-template-rows:minmax(0,1fr) auto;aspect-ratio:4/3}
+.dev .lcd svg{grid-column:1/-1;width:100%;height:100%;aspect-ratio:auto;min-height:0}
+.dev .frow{padding:.3rem .6rem;font-size:.8rem;gap:.5rem}.dev .frow b{font-size:1rem;min-width:2.6rem}.dev .frow>i{height:.6rem}
+.dev .bar span{padding:.3rem .6rem;font-size:.8rem;white-space:nowrap}.dev .bar b{display:inline;font-size:1rem;margin-left:.3rem}
+.ui[data-l=b] .dev .frow{grid-column:1/-1}
