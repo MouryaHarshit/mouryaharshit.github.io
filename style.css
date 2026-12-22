@@ -165,3 +165,8 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .pr output{display:block;text-align:center;font-weight:680;font-size:1.3rem;background:var(--paper);border:1px solid var(--line);padding:.25rem 0}
 .app figcaption{max-width:16.5rem}
 .pr{grid-template-columns:2.4rem 1fr auto 2.4rem}.pr .u{font-size:.85rem;font-weight:600}
+.ahr{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.ahr .ah{margin:0;text-align:left}
+.cn{font:600 .8rem Archivo,Arial,sans-serif;border:2px solid var(--blue);background:var(--paper);color:var(--blue);padding:.3rem .55rem;cursor:pointer}
+.cn[aria-pressed=false]{background:var(--blue);color:#fff}
+.st{margin:.3rem 0 .4rem;font-size:.8rem;color:var(--soft)}
+.phone.off .ab{opacity:.45}
