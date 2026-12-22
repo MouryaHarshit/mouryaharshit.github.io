@@ -44,14 +44,7 @@
 <p>It also showed the next problem to solve: on the blade surface, the sensor and its wires would touch tissue.</p></div></section>
 <section id="prototype-3"><div class="wrap"><h3 class="sub">Prototype 3: the sensor moves inside</h3>
 <div class="two"><div><p>The blade became a separate part on a hinge, which let me move the force sensor from the blade surface to the inside. A smaller computer, a Raspberry Pi Zero 2 W, replaced the Raspberry Pi 4. This prototype is the basis of the patent application.</p></div>
-<div class="viewer"><img id="p3" src="../assets/view/c00.webp" width="640" height="640" alt="CAD model of prototype 3: housing, support plate and blade">
-<label>Take it apart<input id="p3r" type="range" min="0" max="11" value="0"></label>
-<ul class="key"><li><i style="background:#3d5599"></i>Blade on its support</li><li><i style="background:#e6a12f"></i>Support plate</li><li><i style="background:#b4bfdd"></i>Handle and housing</li></ul></div></div>
-<script>
-(function(){var m=document.getElementById('p3'),r=document.getElementById('p3r'),c;function u(i){return'../assets/view/c'+(i<10?'0':'')+i+'.webp'}
-function load(){if(c)return;c=[];for(var i=0;i<12;i++){var k=new Image();k.src=u(i);c.push(k)}}
-r.addEventListener('pointerdown',load);r.addEventListener('input',function(){load();m.src=u(+r.value)})})();
-</script>
+<div class="stage"><img src="../assets/img/vl-v2.webp" alt="CAD model of prototype 3"></div></div>
 <div class="part" id="force"><h4>How the force is measured</h4>
 <p>The sensor never touches tissue. The blade is a sleeve that slides over a fixed support and snaps onto a pivot near the handle. When tissue pushes on the blade, the blade turns very slightly and a bump inside it presses on the sensor.</p>
 <figure class="mech"><svg id="mech" viewBox="110 0 790 490" role="img" aria-label="Section through the blade. The blade is a sleeve over a fixed support and pivots near the handle. A bump inside the blade sits just above a sensor on the support.">
