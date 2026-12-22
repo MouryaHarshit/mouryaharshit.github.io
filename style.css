@@ -201,3 +201,4 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .pr .pn{font-size:.78rem}.pr button{font-size:1rem;padding:.05rem 0}.pr output{font-size:1rem;padding:.12rem 0}
 .apps{grid-template-columns:repeat(2,minmax(0,16.5rem));gap:3rem}
 .phone.shot{padding:0;overflow:hidden;background:#fff}.phone.shot img{display:block;width:100%;height:auto;background:none}
+.apps{grid-template-columns:repeat(3,16.5rem);gap:2rem}
