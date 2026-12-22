@@ -60,7 +60,7 @@ figcaption{margin-top:.6rem;font-size:.95rem;color:var(--soft);max-width:65ch}
 .stage{background:var(--bench);padding:2rem;display:grid;place-items:center}
 .stage img{max-height:26rem;width:auto}
 .steps{counter-reset:s;list-style:none;margin:1.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
-.steps li{counter-increment:s;border-top:4px solid var(--blue);padding-top:.8rem}
+.steps li{counter-increment:s;padding-top:0}
 .steps li::before{content:counter(s);display:block;font-weight:680;font-size:1.5rem;color:var(--blue)}
 .next{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:1rem 2rem}
 svg text{font-family:Archivo,Arial,sans-serif}
@@ -135,7 +135,7 @@ body:has(.shell) .top,body:has(.shell) .foot .wrap{max-width:88rem}
 .key.cols{columns:2;gap:1.5rem}.key.cols li{break-inside:avoid}
 #vimg{aspect-ratio:1;object-fit:contain}
 .pdp{counter-reset:s -1;grid-template-columns:repeat(3,1fr);gap:1.6rem 1.5rem}
-.pdp .off{border-top-color:var(--line);color:var(--soft)}.pdp .off::before{color:var(--soft)}
+.pdp .off{color:var(--soft)}.pdp .off::before{color:var(--soft)}
 @media(max-width:46rem){.pdp{grid-template-columns:1fr}}
 .phase>.wrap::before{content:"";display:block;height:4px;background:var(--blue);margin-bottom:1.4rem}
 h3.sub{font-size:clamp(1.3rem,2.2vw,1.6rem);letter-spacing:-.005em}
