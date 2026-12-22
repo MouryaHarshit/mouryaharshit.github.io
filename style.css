@@ -182,3 +182,8 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:1.5rem}
 .grid2 img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .credit{font-size:.9rem;color:var(--soft)}
+.apph{margin:2.2rem 0 0;font-size:1.15rem;font-weight:640}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,18rem));gap:3rem;align-items:start;margin-top:1rem}
+.apps .app img{width:100%;max-height:30rem;object-fit:contain;background:var(--bench)}
+.apps .appwrap{display:block}
+.apps .app figcaption{max-width:18rem}
