@@ -8,13 +8,13 @@
 <meta property="og:title" content="Product design | Harshit Mourya">
 <meta property="og:description" content="Product design work by Harshit Mourya: video laryngoscope, smart medical jacket, calibration rig.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 3v12q0 12 16 10' fill='none' stroke='%233d5599' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=58318061">
+<link rel="stylesheet" href="style.css?v=14030fd9">
 </head>
 <body>
 <header class="wrap top"><a class="name" href="index.html">Harshit Mourya</a>
 <nav aria-label="Main"><a href="index.html">Home</a><a href="design.html" aria-current="page">Product design</a><a href="research.html">Research</a><a href="#contact">Contact</a></nav></header>
 <main>
-<div class="shell"><nav class="side" aria-label="Products"><p>Products</p><ul><li><a class="prod" href="projects/laryngoscope.html"><img src="assets/img/vl-p5.webp" alt=""><span>Video laryngoscope</span></a></li><li><a class="prod" href="projects/jacket.html"><img src="assets/img/jacket-cad.webp" alt=""><span>Smart medical jacket</span></a></li></ul><p class="sm">Smaller builds</p><ul><li><a class="smb" href="projects/ration.html">Ration centre hygiene system</a></li><li><a class="smb" href="projects/autocal.html">AutoCal calibration rig</a></li></ul></nav><div class="col">
+<div class="shell"><nav class="side" aria-label="Products"><p>Products</p><ul><li><a class="prod" href="projects/laryngoscope.html"><img src="assets/img/vl-p5.webp" alt=""><span>Video laryngoscope</span></a></li><li><a class="prod" href="projects/autocal.html"><img src="assets/img/autocal-iso.webp" alt=""><span>AutoCal calibration rig</span></a></li><li><a class="prod" href="projects/jacket.html"><img src="assets/img/jacket-cad.webp" alt=""><span>Smart medical jacket</span></a></li></ul><p class="sm">Smaller builds</p><ul><li><a class="smb" href="projects/ration.html">Ration centre hygiene system</a></li></ul></nav><div class="col">
 <div class="wrap intro"><h1>Product design</h1><p>Devices I have taken from a user need to something that can be held, worn or tested.</p></div>
 <section><div class="wrap"><h2>My product development process</h2><p>I follow the product development process described by Ulrich and Eppinger in <cite>Product Design and Development</cite>. When a device has to be built and tested many times, I use its spiral form and repeat phases 2 to 4.</p>
 <ol class="steps pdp"><li><b>Planning</b>Choose the problem and set the goal with the people who face it.</li><li><b>Concept development</b>Identify needs, set target specifications, then generate, select and test concepts.</li><li><b>System-level design</b>Split the product into modules and decide how they connect.</li><li><b>Detail design</b>Fix the geometry, materials, electronics and code.</li><li><b>Testing and refinement</b>Build prototypes, test them on the bench or with users, and refine.</li></ol></div></section>
@@ -23,16 +23,19 @@
 <div><p>A device for placing a breathing tube. Its blade is shaped from CT scans, and it shows the clinician how much force is being applied.</p>
 <dl class="spec"><div><dt>Sensing</dt><dd>Blade force, time and SpO<sub>2</sub>. <a href="projects/laryngoscope.html#force">See how force is measured</a></dd></div><div><dt>Screen</dt><dd>Camera view with colour and sound alerts</dd></div><div><dt>Electronics</dt><dd>Raspberry Pi Zero 2 W with a circuit board I designed and assembled</dd></div><div><dt>Body</dt><dd>3D printed, with a separate blade</dd></div><div><dt>Phase</dt><dd>Testing and refinement, in progress. Prototype 1 was tried on a manikin, and the force sensing is being characterised on the bench</dd></div></dl>
 <a class="open" href="projects/laryngoscope.html">Read the laryngoscope project</a></div></div></div></section>
+<section id="autocal"><div class="wrap"><h2>AutoCal calibration rig</h2><div class="two">
+<div class="stage"><img src="assets/img/autocal-built-front.webp" width="749" height="900" alt="The built AutoCal rig: aluminium frame, stepper motor, lead screw and carriage with load cell"></div>
+<div><p>A bench rig that calibrates the force sensor inside the assembled laryngoscope. A stepper motor presses on the blade under closed-loop control and compares the device's sensor with a reference load cell.</p>
+<dl class="spec"><div><dt>Device sensor</dt><dd>FSR, 0 to 100 N</dd></div><div><dt>Reference</dt><dd>Load cell, 0 to 10 kg (about 98 N)</dd></div><div><dt>Drive</dt><dd>Stepper motor, lead screw and guide rod</dd></div><div><dt>Controller</dt><dd>XIAO ESP32-S3, firmware I wrote</dd></div><div><dt>Status</dt><dd>Built, being tested</dd></div></dl>
+<a class="open" href="projects/autocal.html">Read the AutoCal project</a></div></div></div></section>
 <section id="jacket"><div class="wrap"><h2>Smart medical jacket</h2><div class="two"><img src="assets/img/jacket-cad.webp" width="1043" height="628" alt="CAD model of the jacket concept">
 <div><p>One garment for support, massage and heat, for people with arthritis or back pain.</p>
 <dl class="spec"><div><dt>Support</dt><dd>Air supports at the neck, ribs and waist, held at a set pressure</dd></div><div><dt>Massage and heat</dt><dd>Vibration motors and heating pads</dd></div><div><dt>Control</dt><dd>Android app and Arduino for support and massage; a push button for temperature</dd></div><div><dt>Phase</dt><dd>Testing and refinement. 33 visitors tried it at the IIT Delhi Open House 2018</dd></div><div><dt>In the news</dt><dd>Two national channels, Zee News and News Nation. <a href="projects/jacket.html#in-the-news">Watch the reports</a></dd></div><div><dt>Patent</dt><dd>Indian Patent 449938, granted</dd></div></dl>
 <a class="open" href="projects/jacket.html">Read the jacket project</a></div></div></div></section>
-<section id="smaller-builds"><div class="wrap"><h2>Smaller builds and work in progress</h2><div class="small">
+<section id="smaller-builds"><div class="wrap"><h2>Smaller builds</h2><div class="small">
 <article id="ration"><h3>Ration centre hygiene system</h3><p>A 2021 course project during COVID. An infrared sensor triggers a sanitizer spray, and only then does a gate open to the shared fingerprint reader. Built as a cardboard and Arduino proof of concept.</p>
 <img src="assets/img/ration-prototype.webp" width="800" height="430" alt="Cardboard and Arduino prototype of the station"><p><a href="projects/ration.html">Read the ration centre project</a></p></article>
-<article id="autocal"><h3>AutoCal, a calibration rig</h3><p>Force sensors inside a device need calibrating after assembly. AutoCal presses on the laryngoscope blade with a stepper motor under closed-loop force control and compares the built-in force sensor (FSR, 0 to 100 N) with a 0 to 10 kg (about 98 N) reference load cell. It is built and being tested.</p>
-<div class="pair"><img src="assets/img/autocal-iso.webp" alt="CAD render of AutoCal: aluminium extrusion frame, stepper motor and lead screw above the laryngoscope fixture"><img src="assets/img/autocal-front.webp" alt="Front view of the AutoCal CAD model"></div><p class="cap">CAD model</p>
-<div class="pair"><img src="assets/img/autocal-built-angle.webp" alt="The built AutoCal rig on the lab bench, angled view"><img src="assets/img/autocal-built-front.webp" alt="The built AutoCal rig, front view"></div><p class="cap">The built rig, with the laryngoscope fixture on the right upright</p><p><a href="projects/autocal.html">Read the AutoCal project</a></p></article></div></div></section></div></div>
+</div></div></section></div></div>
 </main>
 <footer class="foot" id="contact"><div class="wrap">
 <h2>Contact</h2>
