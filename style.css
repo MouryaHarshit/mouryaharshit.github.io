@@ -208,3 +208,4 @@ section:has(>.wrap>h3.sub){padding-top:2.8rem}
 @media(max-width:46rem){.apps{grid-template-columns:minmax(0,1fr)}.apps>*{min-width:0}}
 .pains{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.pains li{background:var(--bench);border-radius:6px;padding:1rem 1.1rem}.pains p{margin:0;font-weight:600;font-size:1.02rem;line-height:1.4}.pains p::before{content:"\201C";color:var(--blue);font-size:1.6rem;line-height:0;vertical-align:-.35em;margin-right:.15em}.pains span{display:block;margin-top:.5rem;font-size:.88rem;color:var(--soft)}
 .note{font-size:.9rem;color:var(--soft);margin-top:.6rem}
+#autocal img{max-height:26rem;width:auto;margin:.8rem auto}
